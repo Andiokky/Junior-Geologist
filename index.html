@@ -1,1 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Geologist Cilik - Pixel Art</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
+<div id="game-wrap">
+  <canvas id="canvas" width="480" height="270"></canvas>
+
+  <div id="banner">PETA DUNIA • PILIH LOKASI</div>
+
+  <div class="top-ui">
+    <div style="display:flex; gap:10px;">
+      <button id="btn-home" class="btn-circle hidden" title="Peta Dunia">🗺️</button>
+      <button id="btn-sound" class="btn-circle btn-sound" title="Suara">🔊</button>
+    </div>
+    <button id="btn-museum" class="btn-circle btn-museum" title="Museum">
+      🏆
+      <span id="badge-new" class="badge hidden">!</span>
+    </button>
+  </div>
+
+  <div id="map-pins"></div>
+
+  <div id="toolbar" class="toolbar hidden">
+    <button class="tool-btn" data-tool="detector" title="Detektor">📡</button>
+    <button class="tool-btn" data-tool="hammer" title="Palu">🔨</button>
+    <button class="tool-btn" data-tool="brush" title="Kuas">🖌️</button>
+    <button class="tool-btn" data-tool="lens" title="Kaca Pembesar">🔍</button>
+  </div>
+
+  <div id="modal-reward" class="modal hidden">
+    <div class="card">
+      <div id="rew-rarity" class="rarity r-langka">LANGKA</div>
+      <div id="rew-icon" class="big-icon">💎</div>
+      <h2 id="rew-name">BERLIAN</h2>
+      <p id="rew-fact">Selamat! Kamu menemukan batu paling keras di seluruh Bumi!</p>
+      <button id="btn-rew-ok" class="btn-ok">SIMPAN KE MUSEUM ⭐</button>
+    </div>
+  </div>
+
+  <div id="modal-museum" class="modal hidden">
+    <div class="card">
+      <h2>🏆 MUSEUM KOLEKSI</h2>
+      <div id="museum-grid" class="museum-grid"></div>
+      <button id="btn-mus-close" class="btn-ok">TUTUP</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
